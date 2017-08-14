@@ -1,1 +1,1 @@
-_TEST FOOTER HERE_
+_test footer - applies globally to all pages_
